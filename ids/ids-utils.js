@@ -1,4 +1,4 @@
-const IDSSource = 'https://www.babelstone.co.uk/CJK/IDS.TXT'
+const IDSSource = './IDS.TXT'
 const response = await fetch(IDSSource)
 if (!response.ok) {
   console.error('IDS.TXT not found')
