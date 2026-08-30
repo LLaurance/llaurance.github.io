@@ -1,0 +1,36 @@
+body {
+  background-color: #7BA23F;
+}
+.rectangle-box {
+  width: 76px;
+  height: 28px;
+  border-radius: 0;
+  border: 2px solid #000000;
+  font-size: 24px;
+  font-family: monospace;
+  box-sizing: border-box;
+}
+.square-box {
+  width: 160px;
+  height: 160px;
+  border-radius: 0;
+  border: 2px solid #000000;
+  font-size: 110px;
+  box-sizing: border-box;
+  text-align: center;
+}
+.grid-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+#ids-table, #unencoded-components {
+  border: 2px solid white;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 0px 4px;
+  border: 1px solid #cccccc; /* Full gridlines */
+}
+#ids-source {
+  width: 15px;
+}

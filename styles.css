@@ -8,5 +8,5 @@ body {
   font-family: 'Jigmo', 'Jigmo2', 'Jigmo3', 'HanaMinExC', 'Hanazono Mincho Ex C Regular', 'HanaMinC','Hanazono Mincho C Regular','HanaMinExB', 'Hanazono Mincho Ex B Regular', 'HanaMinB', 'Hanazono Mincho B Regular'
 }
 :lang(zh) {
-  font-family: 'Plangothic P1', 'Plangothic P2', 'BabelStone Han Plain', 'BabelStone Han', 'FZSong-Extended', 'Arial Unicode MS', DFSongStd, 'STHeiti SC'
+  font-family: 'Plangothic P1', 'Plangothic P2', 'BabelStone Han Plain', 'BabelStone Han', 'FZSong-Extended', 'Arial Unicode MS', DFSongStd, 'STHeiti SC', 'BabelStone Han PUA'
 }

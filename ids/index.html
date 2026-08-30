@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>IDS Playground</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>IDS Playground</h1>
+    <h2>Enter any CJK Unified Ideograph</h2>
+    <div class="grid">
+      <div class="grid-row">
+        <div class="grid-column">
+          <span style="display: inline-flex; font-size: x-large">
+            <button type="button" id="left-button">←</button>
+            U+<input class="rectangle-box" id="code-point-input" placeholder="5B57">
+            <button type="button" id="right-button">→</button>
+          </span>
+          <p><input class="square-box" id="char-input" placeholder="字" autofocus></p>
+        </div>
+        <div class="grid-column">
+          <output id="ids-utils" lang="zh"></output>
+        </div>
+      </div>
+      <p><output id="cjk-unified-ideograph-indicator" for="code-point-input char-input"></output></p>
+    </div>
+    <p>IDS source: <a href="https://www.babelstone.co.uk/CJK/IDS.HTML">BabelStone IDS Database</a> by Andrew West (<span lang="zh-cn">魏安</lang>)</p>
+  </body>
+</html>
