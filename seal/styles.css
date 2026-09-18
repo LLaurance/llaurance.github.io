@@ -1,0 +1,45 @@
+body {
+  background-color: #BC9F77;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 0 auto 20px auto;
+}
+.column-header {
+  margin-top: 0;
+}
+.io {
+  width: 100%;
+  height: 200px;
+  resize: none;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 24px;
+  box-sizing: border-box;
+  border: 2px solid black;
+  padding: 15px;
+}
+#text-input {
+  border: 2px solid;
+}
+#output {
+  background-color: #877F6C;
+  white-space: pre-wrap;
+  color: #EB6101;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px 0;
+}
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

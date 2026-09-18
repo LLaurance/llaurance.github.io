@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Seal Converter</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Seal Converter</h1>
+    <div class="grid-container">
+      <div class="column">
+        <h2 class="column-header">Input</h2>
+        <div>
+          <textarea id="text-input" class="io" lang="zh" rows="6">皇帝立國　維初在昔　嗣世稱王</textarea>
+        </div>
+      </div>
+      <div class="column">
+        <h2 class="column-header">Output</h2>
+        <div id="output" class="io" lang="zh"></div>
+      </div>
+    </div>
+    <div>
+      <div class="buttons">
+        <button id="btn-seal-to-cjk" class="btn">Seal to CJK</button>
+        <button id="btn-cjk-to-seal" class="btn">CJK to Seal</button>
+      </div>
+    </div>
+    <p>Unicode 18.0 adds Seal script. <a href="https://www.unicode.org/versions/Unicode18.0.0/">Check out the changes here.</a></p>
+    <p>Uses <a href="https://www.unicode.org/Public/UCD/latest/ucd/SealSources.txt">SealSources.txt</a>. See <a href="https://www.unicode.org/reports/tr60/">UAX #60</a> for more info.</p>
+    <p><a href="..">Home</a></p>
+  </body>
+</html>
