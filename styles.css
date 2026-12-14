@@ -10,3 +10,9 @@ body {
 :lang(zh) {
   font-family: 'Plangothic P1', 'Plangothic P2', 'BabelStone Han Plain', 'BabelStone Han', 'FZSong-Extended', 'Arial Unicode MS', DFSongStd, 'STHeiti SC', 'BabelStone Han PUA'
 }
+footer {
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  font-size: 1rem;
+}
